@@ -30,15 +30,18 @@ namespace Baitapgiuaky.GUI
         private void InitializeComponent()
         {
             menuStrip1 = new MenuStrip();
-            trangChủToolStripMenuItem = new ToolStripMenuItem();
-            trangChủToolStripMenuItem1 = new ToolStripMenuItem();
-            quảnLýNhânViênToolStripMenuItem = new ToolStripMenuItem();
-            quảnLýSảnPhẩmToolStripMenuItem = new ToolStripMenuItem();
-            hướngDẫnToolStripMenuItem = new ToolStripMenuItem();
-            hóaĐơnToolStripMenuItem = new ToolStripMenuItem();
+            CHUONG1ToolStripMenuItem = new ToolStripMenuItem();
+            bài1ToolStripMenuItem = new ToolStripMenuItem();
+            bài2ToolStripMenuItem = new ToolStripMenuItem();
+            bài3ToolStripMenuItem = new ToolStripMenuItem();
+            CHUONG2NhânViênToolStripMenuItem = new ToolStripMenuItem();
+            CHUONG3ToolStripMenuItem = new ToolStripMenuItem();
             tựHọcLMSToolStripMenuItem = new ToolStripMenuItem();
             aPIToolStripMenuItem = new ToolStripMenuItem();
             kếtNốiDatabaseToolStripMenuItem = new ToolStripMenuItem();
+            bài1ToolStripMenuItem1 = new ToolStripMenuItem();
+            bài2ToolStripMenuItem1 = new ToolStripMenuItem();
+            bài3ToolStripMenuItem1 = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -46,106 +49,118 @@ namespace Baitapgiuaky.GUI
             // 
             menuStrip1.BackColor = Color.LightSkyBlue;
             menuStrip1.Dock = DockStyle.Left;
-            menuStrip1.Items.AddRange(new ToolStripItem[] { trangChủToolStripMenuItem, quảnLýNhânViênToolStripMenuItem, quảnLýSảnPhẩmToolStripMenuItem, hướngDẫnToolStripMenuItem, hóaĐơnToolStripMenuItem, tựHọcLMSToolStripMenuItem });
+            menuStrip1.ImageScalingSize = new Size(20, 20);
+            menuStrip1.Items.AddRange(new ToolStripItem[] { CHUONG1ToolStripMenuItem, CHUONG2NhânViênToolStripMenuItem, CHUONG3ToolStripMenuItem, tựHọcLMSToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new Size(159, 507);
+            menuStrip1.Padding = new Padding(7, 3, 0, 3);
+            menuStrip1.Size = new Size(149, 676);
             menuStrip1.TabIndex = 0;
             menuStrip1.Text = "menuStrip1";
             // 
-            // trangChủToolStripMenuItem
+            // CHUONG1ToolStripMenuItem
             // 
-            trangChủToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { trangChủToolStripMenuItem1 });
-            trangChủToolStripMenuItem.Font = new Font("Segoe UI Emoji", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            trangChủToolStripMenuItem.Image = Resource1.home;
-            trangChủToolStripMenuItem.ImageAlign = ContentAlignment.MiddleLeft;
-            trangChủToolStripMenuItem.Margin = new Padding(2);
-            trangChủToolStripMenuItem.Name = "trangChủToolStripMenuItem";
-            trangChủToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
-            trangChủToolStripMenuItem.Size = new Size(142, 43);
-            trangChủToolStripMenuItem.Text = "Trang Chủ";
-            trangChủToolStripMenuItem.TextAlign = ContentAlignment.MiddleLeft;
+            CHUONG1ToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { bài1ToolStripMenuItem, bài2ToolStripMenuItem, bài3ToolStripMenuItem });
+            CHUONG1ToolStripMenuItem.Font = new Font("Sitka Banner", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            CHUONG1ToolStripMenuItem.ImageAlign = ContentAlignment.MiddleLeft;
+            CHUONG1ToolStripMenuItem.Margin = new Padding(2);
+            CHUONG1ToolStripMenuItem.Name = "CHUONG1ToolStripMenuItem";
+            CHUONG1ToolStripMenuItem.Padding = new Padding(4, 3, 2, 20);
+            CHUONG1ToolStripMenuItem.Size = new Size(138, 53);
+            CHUONG1ToolStripMenuItem.Text = "CHƯƠNG 1";
+            CHUONG1ToolStripMenuItem.TextAlign = ContentAlignment.MiddleLeft;
             // 
-            // trangChủToolStripMenuItem1
+            // bài1ToolStripMenuItem
             // 
-            trangChủToolStripMenuItem1.Name = "trangChủToolStripMenuItem1";
-            trangChủToolStripMenuItem1.Size = new Size(180, 22);
-            trangChủToolStripMenuItem1.Text = "Trang Chủ";
+            bài1ToolStripMenuItem.Name = "bài1ToolStripMenuItem";
+            bài1ToolStripMenuItem.Size = new Size(224, 30);
+            bài1ToolStripMenuItem.Text = "Bài 1";
             // 
-            // quảnLýNhânViênToolStripMenuItem
+            // bài2ToolStripMenuItem
             // 
-            quảnLýNhânViênToolStripMenuItem.Font = new Font("Segoe UI Emoji", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            quảnLýNhânViênToolStripMenuItem.Image = Resource1.user;
-            quảnLýNhânViênToolStripMenuItem.Margin = new Padding(0, 3, 1, 3);
-            quảnLýNhânViênToolStripMenuItem.Name = "quảnLýNhânViênToolStripMenuItem";
-            quảnLýNhânViênToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
-            quảnLýNhânViênToolStripMenuItem.Size = new Size(145, 43);
-            quảnLýNhânViênToolStripMenuItem.Text = "Quản lý nhân viên";
+            bài2ToolStripMenuItem.Name = "bài2ToolStripMenuItem";
+            bài2ToolStripMenuItem.Size = new Size(224, 30);
+            bài2ToolStripMenuItem.Text = "Bài 2";
             // 
-            // quảnLýSảnPhẩmToolStripMenuItem
+            // bài3ToolStripMenuItem
             // 
-            quảnLýSảnPhẩmToolStripMenuItem.Font = new Font("Segoe UI Emoji", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            quảnLýSảnPhẩmToolStripMenuItem.Image = Resource1.box_open_full;
-            quảnLýSảnPhẩmToolStripMenuItem.Margin = new Padding(0, 3, 3, 0);
-            quảnLýSảnPhẩmToolStripMenuItem.Name = "quảnLýSảnPhẩmToolStripMenuItem";
-            quảnLýSảnPhẩmToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
-            quảnLýSảnPhẩmToolStripMenuItem.Size = new Size(143, 43);
-            quảnLýSảnPhẩmToolStripMenuItem.Text = "Quản lý sản phẩm";
+            bài3ToolStripMenuItem.Name = "bài3ToolStripMenuItem";
+            bài3ToolStripMenuItem.Size = new Size(224, 30);
+            bài3ToolStripMenuItem.Text = "Bài 3";
             // 
-            // hướngDẫnToolStripMenuItem
+            // CHUONG2NhânViênToolStripMenuItem
             // 
-            hướngDẫnToolStripMenuItem.Font = new Font("Segoe UI Emoji", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            hướngDẫnToolStripMenuItem.Image = Resource1.guide_alt;
-            hướngDẫnToolStripMenuItem.ImageAlign = ContentAlignment.MiddleLeft;
-            hướngDẫnToolStripMenuItem.Margin = new Padding(0, 3, 2, 3);
-            hướngDẫnToolStripMenuItem.Name = "hướngDẫnToolStripMenuItem";
-            hướngDẫnToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
-            hướngDẫnToolStripMenuItem.Size = new Size(144, 43);
-            hướngDẫnToolStripMenuItem.Text = "Hướng dẫn";
-            hướngDẫnToolStripMenuItem.TextAlign = ContentAlignment.MiddleLeft;
+            CHUONG2NhânViênToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { bài1ToolStripMenuItem1, bài2ToolStripMenuItem1, bài3ToolStripMenuItem1 });
+            CHUONG2NhânViênToolStripMenuItem.Font = new Font("Sitka Banner", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            CHUONG2NhânViênToolStripMenuItem.Margin = new Padding(0, 3, 1, 3);
+            CHUONG2NhânViênToolStripMenuItem.Name = "CHUONG2NhânViênToolStripMenuItem";
+            CHUONG2NhânViênToolStripMenuItem.Padding = new Padding(4, 3, 2, 20);
+            CHUONG2NhânViênToolStripMenuItem.Size = new Size(141, 53);
+            CHUONG2NhânViênToolStripMenuItem.Text = "CHƯƠNG 2";
+            CHUONG2NhânViênToolStripMenuItem.TextAlign = ContentAlignment.MiddleLeft;
             // 
-            // hóaĐơnToolStripMenuItem
+            // CHUONG3ToolStripMenuItem
             // 
-            hóaĐơnToolStripMenuItem.Font = new Font("Segoe UI Emoji", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            hóaĐơnToolStripMenuItem.Image = Resource1.point_of_sale_bill;
-            hóaĐơnToolStripMenuItem.ImageAlign = ContentAlignment.MiddleLeft;
-            hóaĐơnToolStripMenuItem.Margin = new Padding(1, 3, 0, 3);
-            hóaĐơnToolStripMenuItem.Name = "hóaĐơnToolStripMenuItem";
-            hóaĐơnToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
-            hóaĐơnToolStripMenuItem.Size = new Size(145, 43);
-            hóaĐơnToolStripMenuItem.Text = "Hóa đơn";
+            CHUONG3ToolStripMenuItem.Font = new Font("Sitka Banner", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            CHUONG3ToolStripMenuItem.ImageAlign = ContentAlignment.MiddleLeft;
+            CHUONG3ToolStripMenuItem.Margin = new Padding(0, 3, 3, 0);
+            CHUONG3ToolStripMenuItem.Name = "CHUONG3ToolStripMenuItem";
+            CHUONG3ToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
+            CHUONG3ToolStripMenuItem.Size = new Size(139, 53);
+            CHUONG3ToolStripMenuItem.Text = "CHƯƠNG 3";
+            CHUONG3ToolStripMenuItem.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // tựHọcLMSToolStripMenuItem
             // 
             tựHọcLMSToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { aPIToolStripMenuItem, kếtNốiDatabaseToolStripMenuItem });
-            tựHọcLMSToolStripMenuItem.Font = new Font("Segoe UI Emoji", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            tựHọcLMSToolStripMenuItem.Font = new Font("Sitka Banner", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             tựHọcLMSToolStripMenuItem.Image = Resource1.reading;
             tựHọcLMSToolStripMenuItem.ImageAlign = ContentAlignment.MiddleLeft;
             tựHọcLMSToolStripMenuItem.Margin = new Padding(1, 3, 0, 3);
             tựHọcLMSToolStripMenuItem.Name = "tựHọcLMSToolStripMenuItem";
             tựHọcLMSToolStripMenuItem.Padding = new Padding(4, 3, 4, 20);
-            tựHọcLMSToolStripMenuItem.Size = new Size(145, 43);
-            tựHọcLMSToolStripMenuItem.Text = "Tự học LMS";
+            tựHọcLMSToolStripMenuItem.Size = new Size(141, 53);
+            tựHọcLMSToolStripMenuItem.Text = "TỰ HỌC LMS";
             // 
             // aPIToolStripMenuItem
             // 
             aPIToolStripMenuItem.Name = "aPIToolStripMenuItem";
-            aPIToolStripMenuItem.Size = new Size(181, 22);
+            aPIToolStripMenuItem.Size = new Size(225, 26);
             aPIToolStripMenuItem.Text = "API";
             // 
             // kếtNốiDatabaseToolStripMenuItem
             // 
             kếtNốiDatabaseToolStripMenuItem.Name = "kếtNốiDatabaseToolStripMenuItem";
-            kếtNốiDatabaseToolStripMenuItem.Size = new Size(181, 22);
+            kếtNốiDatabaseToolStripMenuItem.Size = new Size(225, 26);
             kếtNốiDatabaseToolStripMenuItem.Text = "Kết Nối Database";
+            // 
+            // bài1ToolStripMenuItem1
+            // 
+            bài1ToolStripMenuItem1.Name = "bài1ToolStripMenuItem1";
+            bài1ToolStripMenuItem1.Size = new Size(224, 30);
+            bài1ToolStripMenuItem1.Text = "Bài 1";
+            // 
+            // bài2ToolStripMenuItem1
+            // 
+            bài2ToolStripMenuItem1.Name = "bài2ToolStripMenuItem1";
+            bài2ToolStripMenuItem1.Size = new Size(224, 30);
+            bài2ToolStripMenuItem1.Text = "Bài 2";
+            // 
+            // bài3ToolStripMenuItem1
+            // 
+            bài3ToolStripMenuItem1.Name = "bài3ToolStripMenuItem1";
+            bài3ToolStripMenuItem1.Size = new Size(224, 30);
+            bài3ToolStripMenuItem1.Text = "Bài 3";
             // 
             // FormTrangChu
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(848, 507);
+            ClientSize = new Size(969, 676);
             Controls.Add(menuStrip1);
+            IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "FormTrangChu";
             Text = "Trang chủ";
             Load += FormTrangChu_Load;
@@ -158,14 +173,17 @@ namespace Baitapgiuaky.GUI
         #endregion
 
         private MenuStrip menuStrip1;
-        private ToolStripMenuItem trangChủToolStripMenuItem;
-        private ToolStripMenuItem quảnLýNhânViênToolStripMenuItem;
-        private ToolStripMenuItem quảnLýSảnPhẩmToolStripMenuItem;
-        private ToolStripMenuItem trangChủToolStripMenuItem1;
-        private ToolStripMenuItem hướngDẫnToolStripMenuItem;
-        private ToolStripMenuItem hóaĐơnToolStripMenuItem;
+        private ToolStripMenuItem CHUONG1ToolStripMenuItem;
+        private ToolStripMenuItem CHUONG2NhânViênToolStripMenuItem;
+        private ToolStripMenuItem CHUONG3ToolStripMenuItem;
         private ToolStripMenuItem tựHọcLMSToolStripMenuItem;
         private ToolStripMenuItem aPIToolStripMenuItem;
         private ToolStripMenuItem kếtNốiDatabaseToolStripMenuItem;
+        private ToolStripMenuItem bài1ToolStripMenuItem;
+        private ToolStripMenuItem bài2ToolStripMenuItem;
+        private ToolStripMenuItem bài3ToolStripMenuItem;
+        private ToolStripMenuItem bài1ToolStripMenuItem1;
+        private ToolStripMenuItem bài2ToolStripMenuItem1;
+        private ToolStripMenuItem bài3ToolStripMenuItem1;
     }
 }

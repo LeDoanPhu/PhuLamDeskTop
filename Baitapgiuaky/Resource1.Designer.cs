@@ -93,6 +93,16 @@ namespace Baitapgiuaky {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Logo_Đại_học_UEH_cũ_trước_ngày_27_tháng_10_năm_2021 {
+            get {
+                object obj = ResourceManager.GetObject("Logo_Đại_học_UEH_cũ_trước_ngày_27_tháng_10_năm_2021", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap point_of_sale_bill {
             get {
                 object obj = ResourceManager.GetObject("point-of-sale-bill", resourceCulture);

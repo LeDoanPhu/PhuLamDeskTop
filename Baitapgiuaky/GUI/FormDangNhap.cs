@@ -25,9 +25,8 @@ namespace Baitapgiuaky.GUI
             if (username == "admin" && password == "1234")
             {
                 MessageBox.Show("Đăng nhập thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                // Chuyển đến form chính hoặc thực hiện các hành động khác
-               FormTrangChu trangchu = new FormTrangChu();
-                trangchu.Show();
+                this.DialogResult = DialogResult.OK;
+                this.Close();
             }
             else
             {

@@ -1,4 +1,4 @@
-
+﻿
 using Baitapgiuaky.GUI;
 using System;
 using System.Windows.Forms;
@@ -14,10 +14,23 @@ namespace Baitapgiuaky
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
-            ApplicationConfiguration.Initialize();
-            Application.Run(new FormDangNhap());
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+
+            // Mở form đăng nhập trước
+            FormDangNhap login = new FormDangNhap();
+
+            // Nếu đăng nhập thành công → trả về true
+            if (login.ShowDialog() == DialogResult.OK)
+            {
+                // Mở form trang chủ
+                Application.Run(new FormTrangChu());
+            }
+            else
+            {
+                // Thoát nếu đăng nhập thất bại hoặc nhấn Cancel
+                Application.Exit();
+            }
 
 
         }
