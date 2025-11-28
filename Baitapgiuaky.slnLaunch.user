@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Baitapgiuaky\\Baitapgiuaky.csproj",
+        "Action": "Start",
+        "DebugTarget": "Baitapgiuaky"
+      }
+    ]
+  }
+]
