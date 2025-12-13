@@ -7,6 +7,9 @@
     <ActiveDebugProfile>Baitapgiuaky</ActiveDebugProfile>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Update="GUI\Baitap1.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="GUI\BaiTap1_C2.cs">
       <SubType>Form</SubType>
     </Compile>
