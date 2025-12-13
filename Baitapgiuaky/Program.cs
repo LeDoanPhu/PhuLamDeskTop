@@ -1,7 +1,8 @@
 
+using BaiTap3_4;
 using Baitapgiuaky.GUI;
 using System;
-using System.Windows.Forms;
+using System.Windows.Forms; 
 
 
 namespace Baitapgiuaky
@@ -17,7 +18,7 @@ namespace Baitapgiuaky
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new FormDangNhap());
+            Application.Run(new FormMain());
 
 
         }

@@ -48,7 +48,6 @@
             label1.Size = new Size(76, 23);
             label1.TabIndex = 1;
             label1.Text = "UserName";
-            
             // 
             // lbpassword
             // 
@@ -83,6 +82,7 @@
             button1.TabIndex = 5;
             button1.Text = "Login";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // pictureBox1
             // 
@@ -108,6 +108,7 @@
             Controls.Add(label1);
             Name = "FormDangNhap";
             Text = "Login";
+            KeyDown += FormDangNhap_KeyDown;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();

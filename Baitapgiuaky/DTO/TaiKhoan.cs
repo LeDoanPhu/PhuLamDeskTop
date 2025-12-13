@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace Baitapgiuaky.DTO
 {
-    internal class Class1
+    internal class Taikhoan
     {
+        public string Username { get; set; }
     }
 }

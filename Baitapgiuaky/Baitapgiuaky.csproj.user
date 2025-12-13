@@ -7,7 +7,19 @@
     <ActiveDebugProfile>Baitapgiuaky</ActiveDebugProfile>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Update="GUI\FormTrangChu.cs">
+    <Compile Update="GUI\BaiTap1_C2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormSanPham.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="GUI\FormDangNhap.cs">
