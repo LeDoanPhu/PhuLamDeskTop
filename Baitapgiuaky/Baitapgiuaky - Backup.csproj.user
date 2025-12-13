@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebuggerFlavor>ProjectDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ActiveDebugProfile>Baitapgiuaky</ActiveDebugProfile>
+  </PropertyGroup>
+  <ItemGroup>
+<<<<<<< HEAD
+    <Compile Update="GUI\BaiTap1_C2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormSanPham.cs">
+=======
+    <Compile Update="GUI\Baitap1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormTrangChu.cs">
+>>>>>>> b2f6fa66740beacaf2b84ec01274931cab81571e
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GUI\FormDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
