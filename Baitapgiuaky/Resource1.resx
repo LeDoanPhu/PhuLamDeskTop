@@ -136,4 +136,7 @@
   <data name="reading" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>Resources\reading.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="Logo_Đại_học_UEH_cũ_trước_ngày_27_tháng_10_năm_2021" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Resources\Logo_Đại_học_UEH_cũ_trước_ngày_27_tháng_10_năm_2021.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>

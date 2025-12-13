@@ -43,9 +43,9 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Sitka Display", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(39, 74);
+            label1.Location = new Point(45, 99);
             label1.Name = "label1";
-            label1.Size = new Size(76, 23);
+            label1.Size = new Size(98, 29);
             label1.TabIndex = 1;
             label1.Text = "UserName";
             // 
@@ -53,32 +53,35 @@
             // 
             lbpassword.AutoSize = true;
             lbpassword.Font = new Font("Sitka Display", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lbpassword.Location = new Point(39, 130);
+            lbpassword.Location = new Point(45, 173);
             lbpassword.Name = "lbpassword";
-            lbpassword.Size = new Size(70, 23);
+            lbpassword.Size = new Size(90, 29);
             lbpassword.TabIndex = 2;
             lbpassword.Text = "Password";
             // 
             // txtusername
             // 
-            txtusername.Location = new Point(121, 74);
+            txtusername.Location = new Point(138, 99);
+            txtusername.Margin = new Padding(3, 4, 3, 4);
             txtusername.Name = "txtusername";
-            txtusername.Size = new Size(246, 23);
+            txtusername.Size = new Size(281, 27);
             txtusername.TabIndex = 3;
             // 
             // txtpassword
             // 
-            txtpassword.Location = new Point(121, 130);
+            txtpassword.Location = new Point(138, 173);
+            txtpassword.Margin = new Padding(3, 4, 3, 4);
             txtpassword.Name = "txtpassword";
-            txtpassword.Size = new Size(246, 23);
+            txtpassword.Size = new Size(281, 27);
             txtpassword.TabIndex = 4;
             // 
             // button1
             // 
             button1.Font = new Font("Sylfaen", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Location = new Point(166, 169);
+            button1.Location = new Point(190, 225);
+            button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
-            button1.Size = new Size(102, 32);
+            button1.Size = new Size(117, 43);
             button1.TabIndex = 5;
             button1.Text = "Login";
             button1.UseVisualStyleBackColor = true;
@@ -87,25 +90,27 @@
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(168, 12);
+            pictureBox1.Location = new Point(192, 16);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(100, 50);
+            pictureBox1.Size = new Size(114, 67);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 6;
             pictureBox1.TabStop = false;
             // 
             // FormDangNhap
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Azure;
-            ClientSize = new Size(431, 242);
+            ClientSize = new Size(493, 323);
             Controls.Add(pictureBox1);
             Controls.Add(button1);
             Controls.Add(txtpassword);
             Controls.Add(txtusername);
             Controls.Add(lbpassword);
             Controls.Add(label1);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "FormDangNhap";
             Text = "Login";
             KeyDown += FormDangNhap_KeyDown;
